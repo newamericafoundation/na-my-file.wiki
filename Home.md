@@ -21,7 +21,7 @@ We encourage government agencies, non-profit organizations, and developers from 
 
 ## Getting Started
 
-To get started with the file upload and management system, please refer to the [[Quickstart Guide]] for detailed instructions on setting up the development environment, configuring the necessary dependencies, and deploying the application. The documentation also provides examples and guides on how to use the various features and functionalities of the system.
+To get started with the file upload and management system, please refer to the [[Quickstart]] for detailed instructions on setting up the development environment, configuring the necessary dependencies, and deploying the application. The documentation also provides examples and guides on how to use the various features and functionalities of the system.
 
 ## Repositories and Project Structure
 
@@ -82,7 +82,7 @@ This project is open-source software licensed under the [MIT license](https://op
 
 ### Customization Guide
 
-Want to adapt My File for your organization? Our [[Customization|Customization Guide]] provides comprehensive instructions for:
+Want to adapt My File for your organization? Our [[Customization]] Guide provides comprehensive instructions for:
 
 - Branding and styling
 - Resource naming
@@ -92,7 +92,7 @@ Want to adapt My File for your organization? Our [[Customization|Customization G
 
 ### Troubleshooting
 
-Encountering issues? Check our [[Troubleshooting|Troubleshooting Guide]] for:
+Encountering issues? Check our [[Troubleshooting]] Guide for:
 
 - Common deployment issues
 - Permission problems
