@@ -108,7 +108,7 @@ We strongly recommend setting up a development environment first:
 
 To adapt My File for your organization:
 
-- Follow our [[Customization|Customization Guide]] to configure:
+- Follow our [[Customization]] Guide to configure:
   - Organization details
   - Resource naming
   - Email templates

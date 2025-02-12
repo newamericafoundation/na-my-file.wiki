@@ -12,7 +12,7 @@ At its core, the "My File" application consists of a user-friendly web interface
 
 The following diagram provides a high-level overview of the architecture:
 
-![Infrastructure Diagram](/images/arch.png)
+![Infrastructure Diagram](images/arch.png)
 
 The key components of the "My File" application include:
 

@@ -85,7 +85,7 @@ An IAM (Identity and Access Management) user is like a sub-account within your m
 6. Click "Next: Permissions". On the next page, click "Attach existing policies directly"
 7. Select the following policies that grants the user the necesary permissions for deploying MyFile: Administrator Access for full control, AmazonElastiCacheFullAccess, AWSCloudFormationFullAccess, CloudFrontFullAccess. See the image below for a screenshot of the correct permissions.
 
-![AWS IAM User Permissions for My File](/images/AWS-Permissions.png)
+![AWS IAM User Permissions for My File](images/AWS-Permissions.png)
 
 8. Then click "Next: Tags" (Optional) Add tags like "App: MyFile" to help identify the user, then click "Next: Review"
 9. Review the user details and click "Create user"
@@ -93,7 +93,7 @@ An IAM (Identity and Access Management) user is like a sub-account within your m
 
 You now have an IAM user that the MyFile application can authenticate as to interact with AWS. Remember to login with your IAM user, not with the root user (in the login screen shown below).
 
-![AWS Login Screen](/images/AWS-SignIn.png)
+![AWS Login Screen](images/AWS-SignIn.png)
 
 ### Step 3: Configure the AWS CLI with MyFile Profile
 
