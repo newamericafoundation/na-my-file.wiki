@@ -15,7 +15,7 @@ _My File_ is a mobile-first, open-source platform designed for secure document s
 
 ### Open Source and Available for All Jurisdictions
 
-_My File_ is an open source project, which means that the source code is publicly available and can be freely used, modified, and distributed by anyone. We believe that every jurisdiction should have access to a powerful tool like _My File_ to help their residents securely store and share important documents.
+_My File_ is an open-source project, which means that the source code is publicly available and can be freely used, modified, and distributed by anyone. We believe that every jurisdiction should have access to a responsive and powerful tool like _My File_ to help their residents securely store and share important documents.
 
 We encourage government agencies, non-profit organizations, and developers from any jurisdiction to take advantage of the _My File_ open source project. By adopting and customizing _My File_ to meet the specific needs of your community, you can provide your residents with a valuable service that can help streamline access to essential services and support. Reach out to us if you are using _My File_!
 
