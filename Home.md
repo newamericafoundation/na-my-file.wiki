@@ -4,7 +4,7 @@ Welcome to _My File_! This is the documentation hub, where you can orient yourse
 
 ## What is _My File_?
 
-_My File_ is a mobile-first, open-source platform designed for secure document storage and sharing. Developed and managed through a collaborative, public-interest approach, _My File_ represents a scalable and replicable digital public good informed by human-centered design principles.
+_My File_ is a mobile-first, open-source platform designed for secure document storage and sharing. Developed and managed through a collaborative, public-interest approach, _My File_ represents a scalable and replicable digital public good informed by human-centered design principles. My File is a project of the Digital Impact and Governance Initiative (DIGI) at New America.
 
 ### Key Features
 
